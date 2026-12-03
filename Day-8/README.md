@@ -6,7 +6,6 @@ BookMate AI is a beginner-friendly multi-agent ticket-booking assistant built us
 It uses a Supervisor Agent to coordinate specialized agents and route requests to the correct agent.
 
 ## Agents
-
 1. **Sales Agent** – Handles ticket-booking requests.
 2. **Marketing Agent** – Creates promotional travel posts.
 3. **Approval Agent** – Requests human approval before processing bookings.
@@ -33,6 +32,8 @@ It uses a Supervisor Agent to coordinate specialized agents and route requests t
 
 ```text
 BookMate-Ai/
+├── data/
+│   └── bookings.json
 ├── app.py
 ├── graph.py
 ├── team.py
@@ -40,11 +41,11 @@ BookMate-Ai/
 ├── tools.py
 ├── requirements.txt
 ├── .gitignore
-└── README.md
+├── README.md
+└── team.log
 ```
 
 ## How to Run
-
 1. Install dependencies:
 
    `pip install -r requirements.txt`
@@ -56,7 +57,6 @@ BookMate-Ai/
    `python app.py`
 
 ## Workflow Tests
-
 - Booking approved – Passed
 - Booking rejected – Passed
 - Marketing request – Passed
