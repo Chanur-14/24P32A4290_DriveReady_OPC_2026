@@ -1,65 +1,93 @@
-# BookMate AI – Day 8: Supervisor-Based AI Workforce
+# BookMate AI – Multi-Agent Travel Booking Assistant
 
-## Project Overview
-BookMate AI is a beginner-friendly multi-agent ticket-booking assistant built using Python and LangGraph.
+BookMate AI is a Python-based AI agent project that simulates a travel booking workflow for buses, trains, and flights.
 
-It uses a Supervisor Agent to coordinate specialized agents and route requests to the correct agent.
+## Features
 
-## Agents
-1. **Sales Agent** – Handles ticket-booking requests.
-2. **Marketing Agent** – Creates promotional travel posts.
-3. **Approval Agent** – Requests human approval before processing bookings.
-4. **Operations Agent** – Processes approved bookings.
-5. **Decline Agent** – Handles unsupported or rejected requests.
+- **Multi-Agent Architecture:** Supervisor, Sales, Marketing, Approval, Operations, and FAQ agents.
+- **Pydantic Validation:** Validates passenger details, transport types, seat counts, and travel dates.
+- **Fare Calculation:** Calculates estimated fares using sample transport rates.
+- **Seat Availability:** Checks simulated seat capacity.
+- **Human-in-the-Loop:** Requests approval before processing bookings.
+- **JSON Persistence:** Saves approved bookings with unique booking IDs.
+- **RAG with ChromaDB:** Retrieves relevant information from a sample travel FAQ knowledge base.
+- **Logging:** Records workflow activity.
 
 ## Technologies Used
+
 - Python
 - LangGraph
 - LangChain
-- Groq
 - Pydantic
-- Python-dotenv
-
-## Features
-- Supervisor-based agent routing
-- Shared state between agents
-- Human-in-the-loop approval
-- Recursion limit
-- Workflow logging
-- Booking approval and rejection paths
+- ChromaDB
+- JSON
+- Logging
 
 ## Project Structure
 
 ```text
-BookMate-Ai/
-├── data/
-│   └── bookings.json
+BookMate-AI/
+│
 ├── app.py
-├── graph.py
-├── team.py
 ├── agents.py
+├── team.py
+├── graph.py
+├── schemas.py
 ├── tools.py
+├── knowledge.py
+├── test_schema.py
+├── test_tools.py
+├── test_availability.py
+├── test_rag.py
 ├── requirements.txt
-├── .gitignore
 ├── README.md
-└── team.log
+│
+└── data/
+    ├── bookings.json
+    └── chroma/
 ```
 
-## How to Run
-1. Install dependencies:
+## Installation
 
-   `pip install -r requirements.txt`
+```bash
+git clone https://github.com/Chanur-14/BookMate-AI.git
+cd BookMate-AI
 
-2. Create a `.env` file and add your Groq API key if required by your configuration.
+python -m venv .venv
+```
 
-3. Run:
+Activate the environment on Windows:
 
-   `python app.py`
+```powershell
+.venv\Scripts\activate
+```
 
-## Workflow Tests
-- Booking approved – Passed
-- Booking rejected – Passed
-- Marketing request – Passed
+Install dependencies:
 
-## Note
-This is an educational simulation. It does not connect to real ticket-booking services or issue real tickets.
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Project
+
+```bash
+python app.py
+```
+
+## Important Note
+
+This is an educational prototype. Fare calculation and seat availability use simulated data. It does not connect to real bus, train, or airline booking services.
+
+## Future Improvements
+
+- Live transport booking API integration
+- Real-time seat availability
+- LLM-based supervisor routing
+- Multilingual support
+- Improved travel knowledge base
+
+## Author
+
+Chanur
+
+GitHub: https://github.com/Chanur-14
