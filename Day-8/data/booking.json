@@ -1,0 +1,41 @@
+[
+    {
+        "passenger_name": "Rahul",
+        "transport_type": "bus",
+        "source": "Rajahmundry",
+        "destination": "Hyderabad",
+        "travel_date": "2026-12-10",
+        "seats": 2,
+        "booking_id": "BM-06642351"
+    },
+    {
+        "passenger_name": "Rahul",
+        "transport_type": "bus",
+        "source": "Rajahmundry",
+        "destination": "Hyderabad",
+        "travel_date": "2026-12-10",
+        "seats": 2,
+        "fare": 1300,
+        "booking_id": "BM-B8D51FA4"
+    },
+    {
+        "passenger_name": "Rahul",
+        "transport_type": "bus",
+        "source": "Rajahmundry",
+        "destination": "Hyderabad",
+        "travel_date": "2026-12-10",
+        "seats": 2,
+        "fare": 1300,
+        "booking_id": "BM-C45E5C7D"
+    },
+    {
+        "passenger_name": "chanur",
+        "transport_type": "bus",
+        "source": "Ramesampeta",
+        "destination": "Jangareddygudem",
+        "travel_date": "2026-12-19",
+        "seats": 1,
+        "fare": 650,
+        "booking_id": "BM-C03334B3"
+    }
+]
